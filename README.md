@@ -1,8 +1,7 @@
 # 🧠 Deep Learning Journey
-### From Neural Network Fundamentals to Transfer Learning
 
 <p align="center">
-  **Mathematical Foundations • Neural Architectures • Optimization • Computer Vision • Transfer Learning**
+  ** Complete deep learning journey from neural network to rnn , gru LSTM
 </p>
 
 <p align="center">
